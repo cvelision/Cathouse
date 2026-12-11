@@ -1,0 +1,6 @@
+{
+  "name": "cathouse",
+  "description": "猫と暮らす、小さな物語。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
